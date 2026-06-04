@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dacamome</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+
+    <style>
+
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            overflow-x: hidden;
+        }
+
+        .hero{
+            background-color: #d9c2f0;
+            min-height: 80vh;
+            position: relative;
+        }
+
+        .menu{
+            text-align: right;
+            margin-top: 40px;
+        }
+
+        .menu li{
+            display: inline-block;
+            margin-left: 25px;
+        }
+
+        .menu a{
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        .logo{
+            width: 100px;
+            margin-top: 2px;
+        }
+
+        .bienvenida{
+            margin-top: 120px;
+        }
+
+        .bienvenida h2{
+            font-size: 60px;
+            font-weight: bold;
+        }
+
+        .bienvenida p{
+            font-size: 30px;
+        }
+
+        .foto-principal{
+            width: 100%;
+            max-width: 420px;
+            display: block;
+            margin: auto;
+        }
+
+        .frase{
+            margin-top: 180px;
+            font-style: italic;
+            font-size: 22px;
+        }
+
+        .footer-hero{
+            background-color: #1e1a1f;
+            min-height: 180px;
+            padding-top: 50px;
+        }
+
+        .btn-chat{
+            background-color: #f8e99b;
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        @media (max-width:768px){
+
+            .menu{
+                text-align: center;
+            }
+
+            .bienvenida{
+                margin-top: 50px;
+                text-align: center;
+            }
+
+            .bienvenida h2{
+                font-size: 40px;
+            }
+
+            .frase{
+                margin-top: 30px;
+                text-align: center;
+            }
+
+            .foto-principal{
+                margin-top: 30px;
+            }
+
+            .footer-hero{
+                text-align: center;
+            }
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+<header class="hero">
+
+    <div class="container">
+
+        <nav class="row">
+
+            <div class="col-12 col-md-4">
+                <img src="./Assets/DANILOGO.png" alt="Logo" class="logo">
+            </div>
+
+            <div class="col-12 col-md-8">
+
+                <ul class="menu">
+                    <li><a href="#">INICIO</a></li>
+                    <li><a href="#">SOBRE MÍ</a></li>
+                    <li><a href="#">CONTACTO</a></li>
+                    <li><a href="#">PORTAFOLIO</a></li>
+                </ul>
+
+            </div>
+
+        </nav>
+
+        <section class="row align-items-center">
+
+            <div class="col-12 col-lg-4 bienvenida">
+
+                <p>Bienvenidos a:</p>
+
+                <h2>Dacamome</h2>
+
+            </div>
+
+            <div class="col-12 col-lg-4 text-center">
+
+                <img
+                src="./Assets/WhatsApp_Image_2025-10-08_at_15.38.40-removebg-preview.png"
+                alt="Foto principal"
+                class="foto-principal">
+
+            </div>
+
+            <div class="col-12 col-lg-4 frase">
+
+                <p>
+                    “La verdadera producción audiovisual no busca solo impresionar,
+                    busca conectar.”
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</header>
+<footer>
+
+<section class="footer-hero">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-12">
+
+                <a href="#" class="btn-chat">
+                    CLIC PARA CHATEAR
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+</footer>
+<script src="./js/bootstrap.bundle.js"></script>
+
+</body>
+</html>
